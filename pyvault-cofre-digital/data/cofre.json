@@ -1,0 +1,34 @@
+{
+    "utilizadores": {
+        "frederico": {
+            "hash_password": "8570b8267e1c55401e9732124f372ce886e683f8df4e18c390e5a55d4a004ebd",
+            "salt": "b7037b5b26d3a8c450a7158b34f68d7c",
+            "notas": [
+                {
+                    "titulo_cifrado": "gAAAAABrKldLwvI78rxfCUljE9oIt2omkvDt8pFfRRFPxVmIcmcrRL4QROxDKmtnL9bwhCWzGJD6rS9fff1kfdrqW9uX9ZsTNw==",
+                    "conteudo_cifrado": "gAAAAABrKldLSxFR5-1zDiRbCEGq5vgKblPAIfqetnY9EeuIfMBFZEwQShvcMgW8-NLIGHfNBVo0TWeyQgTFhjEmCQrj5t-58Q=="
+                }
+            ]
+        },
+        "fred": {
+            "hash_password": "c9bd8c6219f06f6dce5a6694f0f6ca1b254c2315dad76d4ed7a187e9141504ae",
+            "salt": "3636df3996c866f30ef5935d497c68d9",
+            "notas": [
+                {
+                    "titulo_cifrado": "gAAAAABrKl7IyVzPY0DHVKRzpyYVK6Se5-uHOIPWx11sJMXPZkphZq6g66x811PmneWHTPuckHtrgWkfjHb0jEfMM_4MxUk6mw==",
+                    "conteudo_cifrado": "gAAAAABrKl7IepSLNQlnFuzvwkOTzVSFVjhrU5e1j5TtOs90m_nnyQVisohMqgOHVXgV2CFFOlnTDmhzbHiGsaaD1um_VU29gQ=="
+                }
+            ]
+        },
+        "maria": {
+            "hash_password": "439588ce14d71ac27abe4de7be7a7c4c20fc3c800a192d00ef9ea8ac646a990a",
+            "salt": "fd788d59b386494b15123a204d72594f",
+            "notas": [
+                {
+                    "titulo_cifrado": "gAAAAABrK-cONhUdjdM9EIWje6KE881YhfzRNVgZ0lZnNULgaJ5LYkw0AZTxaE3LnGYHDI4bQcBv08Z_-kA1K4SXersqRPsHfQ==",
+                    "conteudo_cifrado": "gAAAAABrK-cOpostT9WfxIRLdjLXmKiKHRRGpxSB2YduSd1XpbV-sYvF61z2zWEwPbJSaNo8AEe4T-MXvYEZfFq05SJeqrvHxQ=="
+                }
+            ]
+        }
+    }
+}
